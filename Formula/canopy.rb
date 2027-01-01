@@ -2,24 +2,24 @@ class Canopy < Formula
   desc "Canopy CLI, TUI, and plugin developer tools"
   homepage "https://github.com/canopy-oss/canopy"
   license "MIT"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
       url "https://github.com/canopy-oss/canopy/releases/download/v#{version}/canopy-#{version}-darwin-arm64.tar.gz"
-      sha256 "e392766e2e6927302c718c03496c7681d7c76f0aa8535d956a66dbe89985d705"
+      sha256 "58a9e00ae2aecae9c29c1deb1324b5df8974126d0fc9453379d85c86d044e8b7"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/canopy-oss/canopy/releases/download/v#{version}/canopy-#{version}-linux-arm64.tar.gz"
-      sha256 "4724eef1913870d77ac5161309841c78e09ebac3e0a5798d603b00d5b114ead2"
+      sha256 "5641a43c25759e367745f75d680fd378a9605e2f6a353cba6836e2e5c5a6af5c"
     end
 
     on_intel do
       url "https://github.com/canopy-oss/canopy/releases/download/v#{version}/canopy-#{version}-linux-x86_64.tar.gz"
-      sha256 "3d392cc2b78a86007122844969f25688ae58fd4766e6cc00478ac087143a201b"
+      sha256 "b078636affc0adfd41b359f93f4b51ede5af6f1563f98ca35a4669f06c65d07b"
     end
   end
 

@@ -1,13 +1,13 @@
 cask "canopy" do
-  version "0.1.0"
-  sha256 "76115ffd0f30fb7eab7c0a7aef3e7a33b98e56bb4daf546359305ab6685f9536"
+  version "0.1.1"
+  sha256 "807aa398bbd56f7139fb48647c5c5da3266b084eff4d97240f63d72af57af4ae"
 
   url "https://github.com/canopy-oss/canopy/releases/download/v#{version}/Canopy-#{version}-darwin-arm64.dmg"
   name "Canopy"
   desc "Native macOS workspace client for Canopy"
   homepage "https://github.com/canopy-oss/canopy"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Canopy.app"
 

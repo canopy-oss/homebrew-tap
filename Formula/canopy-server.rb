@@ -2,26 +2,26 @@ class CanopyServer < Formula
   desc "Canopy server with embedded web UI and bundled first-party plugins"
   homepage "https://github.com/canopy-oss/canopy"
   license "MIT"
-  version "0.1.0"
+  version "0.1.1"
 
   depends_on "canopy-oss/tap/canopy"
 
   on_macos do
     on_arm do
       url "https://github.com/canopy-oss/canopy/releases/download/v#{version}/canopy-server-#{version}-darwin-arm64.tar.gz"
-      sha256 "aee9143e5749796c25f3b8563d9c8f66cf5c0e9c08be8f5fa64b636462fa1a9b"
+      sha256 "5d7ccaa9773daa19e8388708576c7c059eb482c50957b879e4521ed49811384d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/canopy-oss/canopy/releases/download/v#{version}/canopy-server-#{version}-linux-arm64.tar.gz"
-      sha256 "7944b64f9fe66c349543acd5563dec3458056fdeda185635909655c5aedc0b62"
+      sha256 "f13a0cf1696e982cf8139fca7f8902f73eb1f72ced933cba019f566d83e02075"
     end
 
     on_intel do
       url "https://github.com/canopy-oss/canopy/releases/download/v#{version}/canopy-server-#{version}-linux-x86_64.tar.gz"
-      sha256 "ddc4bb44862c475a1a80e662b536406366e50e9f9d7f2051413a1a0d1ff14db8"
+      sha256 "e9552cd553e48d383152f13e0d141fd7d3ffbd7ff986459d40b933bb4b12a5f6"
     end
   end
 
